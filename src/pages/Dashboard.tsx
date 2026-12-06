@@ -28,38 +28,40 @@ export default function Dashboard() {
     [tasks]
   );
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
-  const currentPage = Math.min(page, totalPages);
-  const visible = paginate(filtered, currentPage, pageSize);
-
+  const currentPage = Math.min(page, totalPages);   /// need explanation
+  const visible = paginate(filtered, currentPage, pageSize); ///need explanations
+  // If we don't reset the page, the user might see an empty result because page 5 doesn't exist anymore.
   const changeFilters = (next: Filters) => {
     setFilters(next);
     setPage(1);
   };
-
+  // This function changes how many tasks appear on one page.
   const changePageSize = useCallback((size: number) => {
     setPageSize(size);
     setPage(1);
   }, []);
 
+
   const saveTask = (task: Task) => {
-    setData((prev) => {
-      const list = prev ?? [];
-      return list.some((t) => t.id === task.id)
-        ? list.map((t) => (t.id === task.id ? task : t))
-        : [task, ...list];
+    setData((prev) => { // previous liya pehle because muje previous data ke base pe new data add karna padhega
+      const list = prev ?? []; //If the previous list is missing, use an empty array.
+      return list.some((t) => t.id === task.id) //.some() checks whether at least one element satisfies a condition.
+        ? list.map((t) => (t.id === task.id ? task : t)) //This checks every task. If IDs match, replace the old task with the updated task. Otherwise, keep the existing task.
+        : [task, ...list]; //If task doesn't exist, add it
     });
     setEditing(null);
   };
 
   const deleteTask = (id: string) => {
     if (window.confirm("Delete this task?")) {
-      setData((prev) => (prev ?? []).filter((t) => t.id !== id));
+      setData((prev) => (prev ?? []).filter((t) => t.id !== id)); //.filter() creates a new array containing only tasks that satisfy the condition.Keep every task whose ID is NOT equal to the ID being deleted.
     }
   };
 
   const toggleTask = (id: string) => {
     setData((prev) =>
-      (prev ?? []).map((t) => (t.id === id ? { ...t, completed: !t.completed } : t))
+      (prev ?? []).map((t) => (t.id === id ? { ...t, completed: !t.completed } : t)) //We check whether the current task's ID matches the selected ID.
+      // : t means If the task ID doesn't match, return the original task.
     );
   };
 
@@ -69,7 +71,7 @@ export default function Dashboard() {
   return (
     <div>
       <div className="mb-4">
-        <Button onClick={() => setEditing("new")}>+ Add Task</Button>
+        <Button onClick={() => setEditing("new")}>+ Add New Task</Button>
       </div>
 
       <SearchFilters filters={filters} categories={categories} onChange={changeFilters} />
@@ -84,7 +86,6 @@ export default function Dashboard() {
           onDelete={deleteTask}
         />
       )}
-
       <Pagination
         page={currentPage}
         totalPages={totalPages}
@@ -92,7 +93,6 @@ export default function Dashboard() {
         onPageChange={setPage}
         onPageSizeChange={changePageSize}
       />
-
       {editing && (
         <Modal
           title={editing === "new" ? "Add Task" : "Edit Task"}

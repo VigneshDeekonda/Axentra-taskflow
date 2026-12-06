@@ -1,9 +1,7 @@
 // Loads tasks from browser storage or supplies sample tasks on first use.
 import type { Task } from "../types/task";
 import { mockTasks } from "../data/mockTasks";
-
 export const STORAGE_KEY = "tasks";
-
 export function fetchTasks(): Promise<Task[]> {
   return new Promise((resolve, reject) => {
     setTimeout(() => {

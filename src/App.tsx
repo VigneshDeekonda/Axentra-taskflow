@@ -5,12 +5,10 @@ import Navbar from "./components/Navbar";
 import Dashboard from "./pages/Dashboard";
 import TaskDetail from "./pages/TaskDetail";
 import Settings from "./pages/Settings";
-
 export default function App() {
   return (
     <div className="flex min-h-screen flex-col bg-white text-black dark:bg-gray-900 dark:text-white md:flex-row">
       <Sidebar />
-
       <main className="min-w-0 flex-1 p-4 md:p-8">
         <Navbar />
         <Routes>

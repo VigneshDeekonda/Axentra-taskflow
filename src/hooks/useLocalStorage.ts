@@ -1,6 +1,6 @@
 // Keeps React state synchronized with a value saved in browser storage.
 import { useEffect, useState } from "react";
-
+// It remembers data even after you refresh the website.
 export function useLocalStorage<T>(key: string, initialValue: T) {
   const [value, setValue] = useState<T>(() => {
     try {
