@@ -1,3 +1,4 @@
+// Generates sample tasks used when no saved task list exists.
 import type { Task, Priority } from "../types/task";
 const categories = ["Work", "Personal", "Study"];
 const priorities: Priority[] = ["Low", "Medium", "High"];

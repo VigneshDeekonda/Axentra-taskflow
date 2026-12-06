@@ -1,3 +1,4 @@
+// Sets TypeScript compiler options for the React application source.
 {
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",

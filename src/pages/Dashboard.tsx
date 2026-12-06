@@ -1,3 +1,4 @@
+// Loads, filters, paginates, and manages tasks on the main dashboard.
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { Task } from "../types/task";
 import { useFetch } from "../hooks/useFetch";

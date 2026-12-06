@@ -1,3 +1,4 @@
+// Configures ESLint checks for JavaScript, TypeScript, and React hooks.
 import js from '@eslint/js'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'

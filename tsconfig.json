@@ -1,3 +1,4 @@
+// References the separate TypeScript configurations for app and tooling.
 {
   "files": [],
   "references": [

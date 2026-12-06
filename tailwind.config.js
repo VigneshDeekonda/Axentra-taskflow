@@ -1,3 +1,4 @@
+// Configures Tailwind's source scanning and class-based dark mode.
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ["./index.html", "./src/**/*.{ts,tsx}"],

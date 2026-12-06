@@ -1,3 +1,4 @@
+// Loads asynchronous data and exposes its result, loading state, and error.
 import { useEffect, useState } from "react";
 
 export function useFetch<T>(fetcher: () => Promise<T>) {

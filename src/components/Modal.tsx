@@ -1,3 +1,4 @@
+// Renders a reusable dialog with a title, content, and close action.
 import type { ReactNode } from "react";
 import { X } from "lucide-react";
 

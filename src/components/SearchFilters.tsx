@@ -1,3 +1,4 @@
+// Renders controls for searching and filtering tasks by status and category.
 import type { Filters } from "../utils/taskUtils";
 
 interface Props {

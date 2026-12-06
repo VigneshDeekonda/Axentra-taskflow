@@ -1,3 +1,4 @@
+// Defines task filters and helpers for filtering and paginating task lists.
 import type { Task } from "../types/task";
 
 export interface Filters {

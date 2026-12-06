@@ -1,3 +1,4 @@
+// Provides access to the app theme and throws if used outside its provider.
 import { useContext } from "react";
 import { ThemeContext } from "../context/themeContextValue";
 

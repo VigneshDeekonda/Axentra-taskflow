@@ -1,3 +1,4 @@
+// Finds and displays task details for the ID in the current URL.
 import { Link, useParams } from "react-router-dom";
 import { useFetch } from "../hooks/useFetch";
 import { fetchTasks } from "../services/taskService";

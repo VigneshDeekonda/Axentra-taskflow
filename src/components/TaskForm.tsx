@@ -1,3 +1,4 @@
+// Collects task details and submits them for creating or updating a task.
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Priority, Task } from "../types/task";
 import Button from "./Button";

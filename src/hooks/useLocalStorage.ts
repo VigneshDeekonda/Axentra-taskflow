@@ -1,3 +1,4 @@
+// Keeps React state synchronized with a value saved in browser storage.
 import { useEffect, useState } from "react";
 
 export function useLocalStorage<T>(key: string, initialValue: T) {

@@ -1,3 +1,4 @@
+// Provides page navigation and a selector for the number of items per page.
 import { memo } from "react";
 
 interface Props {

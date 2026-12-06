@@ -1,3 +1,4 @@
+// Displays a task priority with a color that matches its level.
 import type { Priority } from "../types/task";
 
 const colors: Record<Priority, string> = {

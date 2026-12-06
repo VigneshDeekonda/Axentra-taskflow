@@ -1,3 +1,4 @@
+// Loads tasks from browser storage or supplies sample tasks on first use.
 import type { Task } from "../types/task";
 import { mockTasks } from "../data/mockTasks";
 

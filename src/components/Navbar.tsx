@@ -1,3 +1,4 @@
+// Displays the app title and a button for switching the color theme.
 import { Moon, Sun } from "lucide-react";
 import { useTheme } from "../hooks/useTheme";
 

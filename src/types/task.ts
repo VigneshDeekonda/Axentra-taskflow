@@ -1,3 +1,4 @@
+// Defines the task data structure and the supported priority values.
 export type Priority = "Low" | "Medium" | "High"; // only these 3 values allowed
 
 export interface Task {

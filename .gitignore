@@ -1,3 +1,4 @@
+# Lists generated files, local settings, logs, and editor files Git should ignore.
 # Logs
 logs
 *.log

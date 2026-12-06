@@ -1,3 +1,4 @@
+/* Loads Tailwind's base styles, components, and utility classes. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;

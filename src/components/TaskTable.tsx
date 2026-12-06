@@ -1,3 +1,4 @@
+// Displays tasks and provides controls to complete, edit, or delete them.
 import { Link } from "react-router-dom";
 import { Pencil, Trash2 } from "lucide-react";
 import type { Task } from "../types/task";

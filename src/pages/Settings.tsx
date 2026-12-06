@@ -1,3 +1,4 @@
+// Shows the current theme and allows the user to switch it.
 import { useTheme } from "../hooks/useTheme";
 import Button from "../components/Button";
 

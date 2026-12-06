@@ -1,3 +1,4 @@
+// Provides navigation links to the dashboard and settings pages.
 import { NavLink } from "react-router-dom";
 import { LayoutDashboard, Settings } from "lucide-react";
 

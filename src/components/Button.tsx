@@ -1,3 +1,4 @@
+// Provides a reusable button with primary, secondary, and danger styles.
 import type { ButtonHTMLAttributes } from "react";
 
 interface Props extends ButtonHTMLAttributes<HTMLButtonElement> {
